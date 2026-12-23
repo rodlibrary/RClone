@@ -1,0 +1,15 @@
+# Never commit Google credentials
+client_secret*.json
+*client*secret*.json
+credentials*.json
+token*.json
+
+# rclone itself is installed separately
+/rclone
+/rclone.exe
+rclone.conf
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
